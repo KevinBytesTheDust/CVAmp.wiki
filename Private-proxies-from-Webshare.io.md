@@ -1,4 +1,4 @@
-### Recommended proxies to use for this tool
+### Recommended and tested proxies to use for this tool
 
 Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g)
 and select the following plan:
