@@ -11,6 +11,11 @@
 ![grafik](https://user-images.githubusercontent.com/16845311/189757368-6003b623-4a43-4ee0-95a3-ed413afaa30e.png)  
 - Add your proxies to proxy\proxy_list.txt or replace the entire file with the downloaded one. 
 
+#### 3. Programm start
+- Start the CTVB executable and wait for the GUI to appear.
+- The _Proxies Available_ variable shows how many proxies were found in the proxy_list.txt.  
+If the counter shows 0, there is a problem with your proxy list and no proxies will be used.
+
 
 
 
