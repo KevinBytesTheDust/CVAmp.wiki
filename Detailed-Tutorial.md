@@ -15,7 +15,7 @@
 - Start the CTVB executable and wait for the GUI to appear.
 - The _Proxies Available_ variable shows how many proxies were found in the proxy_list.txt.  
 If the counter shows 0, there is a problem with your proxy list and no proxies will be used.  
-![grafik](https://user-images.githubusercontent.com/16845311/189856132-533bd7d9-5f34-47fc-a99d-e2a7eefc6cc4.png)
+![grafik](https://user-images.githubusercontent.com/16845311/189863003-f58e961d-2004-4eb6-9972-81b5669334b5.png)
 
 #### 4. Spawn Viewers
 - Add your desired URL at the top.
