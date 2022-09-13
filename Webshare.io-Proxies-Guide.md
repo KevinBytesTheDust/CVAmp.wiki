@@ -22,9 +22,11 @@ Please do not forget to cancel your subscription if you no longer use it.
 
 ### Download your proxy_list.txt
 
-- Download the webshare proxies as a .txt file from the webshare proxy list page:  
-![grafik](https://user-images.githubusercontent.com/16845311/189862865-53a9ba1c-40f8-4780-9eeb-bf7c4dcf7bee.png)
-- Add the proxies from your downloaded files to the proxy\proxy_list.txt or replace the entire file with the downloaded one.
+- Download the webshare proxies as a .txt file by first selecting username/password from the webshare proxy list page  
+![grafik](https://user-images.githubusercontent.com/16845311/189899433-3557ebfa-ad7a-4ac9-92a1-93f036f40092.png)  
+and then downloading/exporting the list:  
+![grafik](https://user-images.githubusercontent.com/16845311/189862865-53a9ba1c-40f8-4780-9eeb-bf7c4dcf7bee.png)  
+- Add the proxies from your downloaded file to the proxy\proxy_list.txt or replace the entire file with the downloaded one.
 - Do not change the filename of proxy_list.txt
 
 
