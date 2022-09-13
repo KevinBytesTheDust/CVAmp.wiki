@@ -11,10 +11,22 @@
 ![grafik](https://user-images.githubusercontent.com/16845311/189757368-6003b623-4a43-4ee0-95a3-ed413afaa30e.png)  
 - Add your proxies to proxy\proxy_list.txt or replace the entire file with the downloaded one. 
 
-#### 3. Programm start
+#### 3. Program start
 - Start the CTVB executable and wait for the GUI to appear.
 - The _Proxies Available_ variable shows how many proxies were found in the proxy_list.txt.  
-If the counter shows 0, there is a problem with your proxy list and no proxies will be used.
+If the counter shows 0, there is a problem with your proxy list and no proxies will be used.  
+![grafik](https://user-images.githubusercontent.com/16845311/189856132-533bd7d9-5f34-47fc-a99d-e2a7eefc6cc4.png)
+
+#### 4. Spawn viewers
+- Add your desired URL at the top.
+- Spawn viewers gradually by pressing _Spawn 1/3 instances_.
+- Wait for the two counters _alive_ and _watching_ to show equal values.
+- The indicator lights show the status of each viewer:  
+![grafik](https://user-images.githubusercontent.com/16845311/189862231-f881f23a-01bb-4d08-9015-b677861a2bfc.png)  
+⬛ - Instance is spawned.  
+🟨 - Instance is buffering.  
+🟩 - Instance is actively watching.
+
 
 
 
