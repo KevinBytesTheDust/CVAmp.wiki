@@ -20,7 +20,11 @@ Please do not forget to cancel your subscription if you no longer use it.
 - Deselect everything
 - If you selected a lower tier in step 1, select High Priority Network.
 
+### Download your proxy_list.txt
 
-
+- Download the webshare proxies as a .txt file from the webshare proxy list page:  
+![grafik](https://user-images.githubusercontent.com/16845311/189862865-53a9ba1c-40f8-4780-9eeb-bf7c4dcf7bee.png)
+- Add the proxies from your downloaded files to the proxy\proxy_list.txt or replace the entire file with the downloaded one.
+- Do not change the filename of proxy_list.txt
 
 
