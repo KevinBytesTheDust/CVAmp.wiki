@@ -17,3 +17,4 @@ Internal ToDo:
 - System requirements for x viewers
 - Windows only
 - Educational purpose
+- Proxy format :::: and without auth
