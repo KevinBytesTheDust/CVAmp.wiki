@@ -11,3 +11,9 @@ If instances are dying or buffering too much, your system/bandwidth/proxy is str
 ### Detailed tutorial
 
 For a more detailed tutorial, please browse through the [Detailed Tutorial](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Detailed-Tutorial).
+
+
+Internal ToDo:
+- System requirements for x viewers
+- Windows only
+- Educational purpose
