@@ -1,6 +1,6 @@
 #### 1. Download CTVB
 - Navigate to the [current CTVB release page](https://github.com/jlplenio/crude-twitch-viewer-bot/releases/latest).  
-- Download the latest executable from the Assets section on the bottom:  
+- Download the latest executable from the _Assets_ section on the bottom:  
 ![grafik](https://user-images.githubusercontent.com/16845311/189755705-51d8196d-68f1-4575-b16c-29922bef1606.png)
 - Extract the zip-archive to a folder.
 
