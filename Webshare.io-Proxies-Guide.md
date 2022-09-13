@@ -1,7 +1,10 @@
 ### Recommended and tested proxies to use for this tool
 
 Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g)
-and select the following plan:
+and order the proxy plan from below.  
+Please do not forget to cancel your subscription if you no longer use it.
+
+### Recommended Webshare.io Proxy Plan
 
 #### 1. Choose Proxy Type
 - Private Proxy  Standard
