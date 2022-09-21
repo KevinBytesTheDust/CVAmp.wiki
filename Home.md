@@ -18,3 +18,5 @@ Internal ToDo:
 - Windows only
 - Educational purpose
 - Proxy format :::: and without auth
+- Explanation of every single part of the GUI. 
+Referenceable via link for easier linking to issues and other wiki pages.
