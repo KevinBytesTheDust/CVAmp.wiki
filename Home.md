@@ -1,3 +1,5 @@
+Disclaimer: For educational purpose only!
+
 ### Quick tutorial
 1. Extract zip file to a folder.
 2. Add your proxies to proxy/proxy_list.txt. Buy some [here](https://www.webshare.io/?referral_code=w6nfvip4qp3g) or follow the [Webshare.io Proxies Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).
@@ -12,9 +14,9 @@ If instances are dying or buffering too much, your system/bandwidth/proxy is str
 
 For a more detailed tutorial, please browse through the [Detailed Tutorial](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Detailed-Tutorial).
 
-Disclaimer: For educational purpose only!
+### System requirements
 
-Internal ToDo:
-- System requirements for x viewers
-- Windows only
-- Explanation of every single part of the GUI. 
+- OS: Windows only!  
+- RAM: Primarily RAM intensive, 8 GB+ required.
+
+With a 12700k and 32 GB RAM, I was able to reach 120 instances.
