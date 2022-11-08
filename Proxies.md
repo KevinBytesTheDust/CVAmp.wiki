@@ -6,5 +6,5 @@ For anonymous proxies, i.e., proxies without a username and password, use the fo
 The _Proxies available_ counter in the tool show how many valid proxies were found in the proxy_list.txt.
 
 # Buy proxies
-Buy proxies directly at [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g) or follow the [Webshare Proxy Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).
+Buy proxies directly at [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g) or follow the [Webshare Proxy Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).  
 These proxies already of the correct format for this tool.
