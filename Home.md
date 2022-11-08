@@ -2,7 +2,7 @@ Disclaimer: For educational purpose only!
 
 ### Quick tutorial
 1. Extract zip file to a folder.
-2. Add your proxies to proxy/proxy_list.txt. Buy trusted proxies[here](https://www.webshare.io/?referral_code=w6nfvip4qp3g) or follow the [Webshare.io Proxies Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).
+2. Add your proxies to proxy/proxy_list.txt. Buy trusted proxies [here](https://www.webshare.io/?referral_code=w6nfvip4qp3g) or follow the [Webshare.io Proxies Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).
 
 
 3. Start executable and wait for the GUI to appear.
