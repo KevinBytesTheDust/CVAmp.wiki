@@ -7,4 +7,4 @@ The _Proxies available_ counter in the tool show how many valid proxies were fou
 
 # Buy proxies
 Buy proxies directly at [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g) or follow the [Webshare Proxy Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).  
-These proxies already of the correct format for this tool.
+These proxies already have the correct format for this tool.
