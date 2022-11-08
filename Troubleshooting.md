@@ -2,7 +2,7 @@
 
 ## Monitor instance color boxes 
 The colors of the instances boxes can give you an insight of what your instances are doing (e.g., buffering, watching). ⬛🟨🟩  
-You can order instances to restart or take a screenshot, too. See [Advanced-features-and-controls](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Advanced-features-and-controls#observe-the-status-of-the-instances).
+You can force instances to restart or take a screenshot, too. See [Advanced-features-and-controls](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Advanced-features-and-controls#observe-the-status-of-the-instances).
 
 ## Take a look into the logs
 
