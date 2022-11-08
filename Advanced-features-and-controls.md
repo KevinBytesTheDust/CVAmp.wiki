@@ -1,6 +1,8 @@
 ### Observe the status of the instances
 
-Each box represents one Chrome instance. The colors represent its status:
+Each box represents one Chrome instance. The colors represent its status:  
+![grafik](https://user-images.githubusercontent.com/16845311/200588421-01c396e6-d4fc-448d-be5f-6eab0c17afdc.png)
+
 
 ⬛ - Instance is spawned. 🟨 - Instance is buffering. 🟩 - Instance is actively watching.
 
