@@ -17,6 +17,7 @@ For a more detailed tutorial, please browse through the [Detailed Tutorial](http
 ### System requirements
 
 - OS: Windows only!  
+- Chrome: Google Chrome must be installed.
 - RAM: Primarily RAM intensive, 8 GB+ required.
 
 With a 12700k and 32 GB RAM, I was able to reach 120 instances.
