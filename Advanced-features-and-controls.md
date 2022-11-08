@@ -12,4 +12,6 @@ Click on the colored squares ⬛🟨🟩 to do the following actions:
 🖱️ Right click: Destroy instance.  
 🖱️ Left click + CTRL: Take screenshot (saved in root folder).  
 
+### Automatic Restarts
+If toggled on, the instances restart every 8-12 minutes. This helps to reduce the memory leak (increase in memory usage over time) introduced by playwright. Side effect of the automatic restarts can be CPU usage spikes and instances counting twice for a short amount of time.
 
