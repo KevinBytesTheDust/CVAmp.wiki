@@ -15,7 +15,7 @@ The logs get overwritten the next time you start the tool.
 
 ## Take and inspect an instance screenshot
 
-Take a screenshot of a running instance by using 🖱️ Left click + CTRL. The screenshot is saved in the root folder.
+Take a screenshot of a running instance by using 🖱️ Left click + CTRL on an instance color box. The screenshot is saved in the root folder.
 Open it and check, if you can see the stream working correctly in the screenshot.
 
 ## Start a headful instance and watch
