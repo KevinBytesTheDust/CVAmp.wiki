@@ -7,7 +7,7 @@ Please do not forget to cancel your subscription if you no longer use it.
 ### Recommended Webshare.io Proxy Plan
 
 #### 1. Choose Proxy Type
-- Private Proxy  Standard
+- Private Proxy Standard
 #### 2. Number of Proxies
 - 50 proxies should suffice
 #### 3. Location
@@ -17,7 +17,7 @@ Please do not forget to cancel your subscription if you no longer use it.
 #### 5. & 6. 
 - leave as default
 #### 7. Additional features
-- Deselect everything
+- If you plan to go higher than 50 viewers, you have to select High Concurrency.
 - If you selected a lower tier in step 1, select High Priority Network.
 
 ### Download your proxy_list.txt
