@@ -1,6 +1,6 @@
 ToDos:
 
-- Token Login  
+- Account/Token Login  
 via requests or via form https://playwright.dev/python/docs/release-notes#locators
 - CPU/RAM usage in exception logging
 - New Relic usage logging
