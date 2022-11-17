@@ -6,7 +6,7 @@
 
 #### 2. Add Proxies
 - Format your own proxies to the format of the [proxy_list.txt](https://github.com/jlplenio/crude-twitch-viewer-bot/blob/master/proxy/proxy_list.txt) file.
-- Alternatively, buy trusted [here](https://www.webshare.io/?referral_code=w6nfvip4qp3g) or follow the [Webshare.io Proxies Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).  
+- Alternatively, buy trusted proxies [here](https://www.webshare.io/?referral_code=w6nfvip4qp3g) or follow the [Webshare.io Proxies Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).  
 Download the webshare proxies as a .txt file by first selecting username/password from the webshare proxy list page  
 ![grafik](https://user-images.githubusercontent.com/16845311/189899433-3557ebfa-ad7a-4ac9-92a1-93f036f40092.png)  
 and then downloading/exporting the list:  
