@@ -5,3 +5,6 @@ via requests or via form https://playwright.dev/python/docs/release-notes#locato
 - CPU/RAM usage in exception logging
 - New Relic usage logging
 - Restart-Queue: One restart every 600s/instance-count
+
+- Build after lint/black/pytest pass
+- dev_release_branch
