@@ -8,3 +8,4 @@ via requests or via form https://playwright.dev/python/docs/release-notes#locato
 
 - Build after lint/black/pytest pass
 - dev_release_branch
+- free proxies not supported docs wiki
