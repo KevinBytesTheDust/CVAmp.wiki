@@ -18,4 +18,6 @@ For a more detailed tutorial, please browse through the [Detailed Tutorial](http
 - Chrome: Google Chrome must be installed.
 - RAM: Primarily RAM intensive, 8 GB+ required. (~200 MB per viewer)
 
-With a 12700k and 32 GB RAM, I was able to reach 120 instances.
+With a 12700k and 32 GB RAM, I was able to reach 120 instances.  
+
+Webshare disclaimer: I get commissions for purchases made through links.
