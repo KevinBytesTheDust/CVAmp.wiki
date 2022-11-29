@@ -32,6 +32,9 @@ If the counter shows 0, there is a problem with your proxy list and no proxies w
 
 
 
+Webshare disclaimer: I get commissions for purchases made through links.
+
+
 
 
 
