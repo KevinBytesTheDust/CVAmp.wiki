@@ -30,3 +30,5 @@ and then downloading/exporting the list:
 - Do not change the filename of proxy_list.txt
 
 
+Webshare disclaimer: I get commissions for purchases made through links.
+
