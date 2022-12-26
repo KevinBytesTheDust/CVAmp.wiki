@@ -9,3 +9,5 @@ via requests or via form https://playwright.dev/python/docs/release-notes#locato
 - Build after lint/black/pytest pass
 - dev_release_branch
 - free proxies not supported docs wiki
+- textfield scrolling breaks with pyinstaller one-exe
+- routine, that restarts and refreshed instances status, detach from and clean gui.py
