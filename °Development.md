@@ -11,3 +11,4 @@ via requests or via form https://playwright.dev/python/docs/release-notes#locato
 - free proxies not supported docs wiki
 - textfield scrolling breaks with pyinstaller one-exe
 - routine, that restarts and refreshes instances status, detach from and clean gui.py
+- command queue, to prevent command overrides
