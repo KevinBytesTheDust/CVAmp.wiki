@@ -15,8 +15,8 @@ Please do not forget to cancel your subscription if you no longer use it.
 #### 4. Bandwidth Limit
 - 250 GB should suffice
 #### 5. & 6. 
-- If you plan to go higher than 50 viewers, you have to select High Concurrency.
-- If you selected a lower tier in step 1, select High Priority Network.
+- Enable High Concurrency, if you plan to go higher than 50 viewers.
+- Enable High Priority Network, if you selected a lower tier in step 1.
 
 ### Download your proxy_list.txt
 
