@@ -10,7 +10,8 @@ Please do not forget to cancel your subscription if you no longer use it.
 - Private Proxy - **Standard**  
 Some viewers may not be counted, if you selected a lower tier.
 #### 2. Number of Proxies
-- 50 proxies should suffice
+- 50 proxies should suffice  
+Or set a custom number of proxies to lower the price.
 #### 3. Location
 - Allocate all proxies in the region closest to you.
 #### 4. Bandwidth Limit
