@@ -8,7 +8,7 @@ Please do not forget to cancel your subscription if you no longer use it.
 
 #### 1. Choose Proxy Type
 - Private Proxy - **Standard**  
-If you selected a lower tier, some viewers may not be counted.
+Some viewers may not be counted, if you selected a lower tier, 
 #### 2. Number of Proxies
 - 50 proxies should suffice
 #### 3. Location
