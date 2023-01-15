@@ -13,10 +13,8 @@ Please do not forget to cancel your subscription if you no longer use it.
 #### 3. Location
 - Allocate all proxies in the region closest to you.
 #### 4. Bandwidth Limit
-- 1000 GB should suffice
+- 250 GB should suffice
 #### 5. & 6. 
-- leave as default
-#### 7. Additional features
 - If you plan to go higher than 50 viewers, you have to select High Concurrency.
 - If you selected a lower tier in step 1, select High Priority Network.
 
