@@ -1,24 +1,25 @@
-### Recommended and tested proxies to use for this tool
+## Recommended and tested proxies to use for this tool
 
 Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g)
-and order the proxy plan from below.  
+and order one of the two proxy plans from below.  
+
+### Choose one of two Webshare.io Proxy plans
+
+#### - Minimum, not all viewers will count. (~$10/month)
+1. Proxy Type: **Proxy Server - Standard**  
+2. Number of Proxies: 100 proxies, to balance uncounted viewers.
+3. Location: Allocate all proxies in the region closest to you.
+4. Bandwidth Limit: 1000 GB should suffice
+6. Enable both High Concurrency and High Priority Network
+
+#### - Optimum, all viewers will count. (~$26/month)
+1. Proxy Type: **Private Proxy - Standard**  
+2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
+3. Location: Allocate all proxies in the region closest to you.
+4. Bandwidth Limit: 250 GB should suffice
+6. Enable High Concurrency, if you go higher than 50 viewers.
+
 Please do not forget to cancel your subscription if you no longer use it.
-
-### Recommended Webshare.io Proxy Plan
-
-#### 1. Choose Proxy Type
-- Private Proxy - **Standard**  
-Some viewers may not be counted, if you selected a lower tier.
-#### 2. Number of Proxies
-- 50 proxies should suffice  
-Or set a custom number of proxies to lower the price.
-#### 3. Location
-- Allocate all proxies in the region closest to you.
-#### 4. Bandwidth Limit
-- 250 GB should suffice
-#### 5. & 6. 
-- Enable High Concurrency, if you plan to go higher than 50 viewers.
-- Enable High Priority Network, if you selected a lower tier in step 1.
 
 ### Download your proxy_list.txt
 
