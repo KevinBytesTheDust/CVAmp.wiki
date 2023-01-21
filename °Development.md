@@ -10,3 +10,4 @@ via requests or via form https://playwright.dev/python/docs/release-notes#locato
 - textfield scrolling breaks with pyinstaller one-exe
 - command queue, to prevent command overrides
 - double browser tab for webshare and the GitHub tutorial
+- Switch up first line in readme to improve description used in google search results
