@@ -6,7 +6,7 @@ and order one of the two proxy plans from below.
 ### Choose one of two Webshare.io Proxy plans (updated 2023.04.14)
 
 #### - Minimum, not all viewers will count. (~$10/month)
-1. Proxy Type: **Proxy Server - Standard**  
+1. Proxy Type: **Proxy Server - Standard Datacenter**  
 2. Number of Proxies: 100 proxies, to balance uncounted viewers.
 3. Location: Allocate all proxies in the region closest to you.
 4. Bandwidth Limit: 1000 GB should suffice
