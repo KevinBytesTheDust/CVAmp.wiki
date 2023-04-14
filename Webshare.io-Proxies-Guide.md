@@ -3,7 +3,7 @@
 Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g)
 and order one of the two proxy plans from below.  
 
-### Choose one of two Webshare.io Proxy plans
+### Choose one of two Webshare.io Proxy plans (updated 2023.04.14)
 
 #### - Minimum, not all viewers will count. (~$10/month)
 1. Proxy Type: **Proxy Server - Standard**  
@@ -12,11 +12,11 @@ and order one of the two proxy plans from below.
 4. Bandwidth Limit: 1000 GB should suffice
 6. Enable both High Concurrency and High Priority Network
 
-#### - Optimum, all viewers will count. (~$26/month)
-1. Proxy Type: **Private Proxy - Standard**  
+#### - Optimum, all viewers will count. (~$27/month)
+1. Proxy Type: **Private Proxy - Standard Datacenter**  
 2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
 3. Location: Allocate all proxies in the region closest to you.
-4. Bandwidth Limit: 250 GB should suffice
+4. Bandwidth Limit: 1000 GB should suffice
 6. Enable High Concurrency, if you go higher than 50 viewers.
 
 Please do not forget to cancel your subscription if you no longer use it.
