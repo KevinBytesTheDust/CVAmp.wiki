@@ -1,7 +1,10 @@
 ## Recommended and tested proxies to use for this tool
 
-Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g)
-and order one of the two proxy plans from below.  
+Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g).
+Navigate to the Proxy Plans and order one of the two proxy plans from below.  
+
+![grafik](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/dbb081a0-2c3d-42e8-a0a9-0702ff0c00be)
+
 
 ### Choose one of two Webshare.io Proxy plans (updated 2023.04.14)
 
