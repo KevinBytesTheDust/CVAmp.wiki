@@ -6,10 +6,10 @@ Navigate to the Proxy Plans and order one of the two proxy plans from below.
 ![grafik](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/2e820150-4603-4f7c-a5fb-bfc0ae71b502)
 
 
-### Choose one of two Webshare.io Proxy plans (updated 2023.04.14)
+### Choose one of two Webshare.io Proxy plans (updated 2023.06.12)
 
 #### - Minimum, not all viewers will count. (~$10/month)
-1. Proxy Type: **Proxy Server - Standard Datacenter**  
+1. Proxy Type: **Proxy Server - Premium Proxy**  
 2. Number of Proxies: 100 proxies, to balance uncounted viewers.
 3. Location: Allocate all proxies in the region closest to you.
 4. Bandwidth Limit: 1000 GB should suffice
