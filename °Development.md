@@ -1,5 +1,6 @@
 ToDos:
 
+- Add Login and "Get Proxies" tab
 - Rebuild GUI with https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTabview
 - Account/Token Login  
 via requests or via form https://playwright.dev/python/docs/release-notes#locators
