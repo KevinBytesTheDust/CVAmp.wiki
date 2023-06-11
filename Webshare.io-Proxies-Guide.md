@@ -15,8 +15,8 @@ Navigate to the Proxy Plans and order one of the two proxy plans from below.
 4. Bandwidth Limit: 1000 GB should suffice
 6. Enable both High Concurrency and High Priority Network
 
-#### - Optimum, all viewers will count. (~$27/month)
-1. Proxy Type: **Private Proxy - Standard Datacenter**  
+#### - Optimum, all viewers will count. (~$36/month)
+1. Proxy Type: **Proxy Server - Private Proxy**  
 2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
 3. Location: Allocate all proxies in the region closest to you.
 4. Bandwidth Limit: 1000 GB should suffice
