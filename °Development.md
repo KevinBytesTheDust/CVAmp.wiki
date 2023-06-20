@@ -1,4 +1,8 @@
 ToDos:
+- twitch consent click broken?
+- twitch cookie improve ccs-selector?
+- filter working user-agents for youtube
+
 
 - Add Login and "Get Proxies" tab
 - Rebuild GUI with https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTabview
