@@ -1,7 +1,5 @@
 ToDos:
-- twitch consent click broken?
-- twitch cookie improve ccs-selector?
-- filter working user-agents for youtube
+- Pyinstaller --windowed option to build macOS doubleclick executable
 
 
 - Add Login and "Get Proxies" tab
