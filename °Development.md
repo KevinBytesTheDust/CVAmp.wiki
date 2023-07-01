@@ -1,7 +1,7 @@
 ToDos:
+- https://googlechromecast.com/enable-google-chromes-high-efficiency-mode-and-battery-saver-mode/
+- Unmute and tabbing
 - Pyinstaller --windowed option to build macOS doubleclick executable
-
-
 - Add Login and "Get Proxies" tab
 - Rebuild GUI with https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTabview
 - Account/Token Login  
