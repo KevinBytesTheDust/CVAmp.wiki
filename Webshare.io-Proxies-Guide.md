@@ -33,6 +33,8 @@ and then downloading/exporting the list:
 
 - Add the proxies from your downloaded file to the proxy\proxy_list.txt file, or replace the entire file with the downloaded one.
 - Do not change the filename of proxy_list.txt
+- Check if the proxy counter shows the correct number of proxies:  
+![grafik](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/6aafe670-4a09-4045-a421-a2b1c67e6e4f)
 
 
 Webshare disclaimer: I get commissions for purchases made through links.
