@@ -31,7 +31,7 @@ Please do not forget to cancel your subscription if you no longer use it.
 and then downloading/exporting the list:  
 ![grafik](https://user-images.githubusercontent.com/16845311/189862865-53a9ba1c-40f8-4780-9eeb-bf7c4dcf7bee.png)  
 
-- Add the proxies from your downloaded file to the proxy\proxy_list.txt file, or replace the entire file with the downloaded one.
+- Add the proxies from your downloaded file to the proxy\proxy_list.txt file.
 - Do not change the filename of proxy_list.txt
 - Check if the proxy counter shows the correct number of proxies:  
 ![grafik](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/6aafe670-4a09-4045-a421-a2b1c67e6e4f)
