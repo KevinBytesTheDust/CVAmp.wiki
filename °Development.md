@@ -1,4 +1,5 @@
 ToDos:
+- update status boxes only on updates
 - https://googlechromecast.com/enable-google-chromes-high-efficiency-mode-and-battery-saver-mode/
 - Unmute and tabbing
 - Pyinstaller --windowed option to build macOS doubleclick executable
