@@ -1,4 +1,8 @@
 ToDos:
+- do not use websocket irc, use python irc with auth_token
+- check established websocket via readyState == 1
+- check for following state
+- revert view port size
 - small viewport could trigger bot detection
 - update status boxes only on updates
 - https://googlechromecast.com/enable-google-chromes-high-efficiency-mode-and-battery-saver-mode/
