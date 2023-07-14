@@ -1,5 +1,5 @@
 ToDos:
-- do not use websocket irc, use python irc with auth_token
+- do not use websocket irc, use python irc with auth_token. for reading chat, feedback if message sent and login confirmation.
 - check established websocket via readyState == 1
 - check for following state
 - revert view port size
