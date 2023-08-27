@@ -1,8 +1,9 @@
 ToDos:
+- give option for random auth_token selection on instance spawn
+- build auth_token + proxy pairs
 - do not use websocket irc, use python irc with auth_token. for reading chat, feedback if message sent and login confirmation.
 - check established websocket via readyState == 1
 - check for following state
-- revert view port size
 - small viewport could trigger bot detection
 - update status boxes only on updates
 - https://googlechromecast.com/enable-google-chromes-high-efficiency-mode-and-battery-saver-mode/
