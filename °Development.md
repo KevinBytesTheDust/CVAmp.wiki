@@ -2,7 +2,7 @@ ToDos:
 - increase timeout for kofi
 - light-weight instances spawning
 - give option for random auth_token selection on instance spawn
-- build auth_token + proxy pairs
+- build auth_token + proxy pairs -> https://github.com/jlplenio/crude-twitch-viewer-bot/discussions/152#discussioncomment-6526221
 - do not use websocket irc, use python irc with auth_token. for reading chat, feedback if message sent and login confirmation.
 - check established websocket via readyState == 1
 - check for following state
