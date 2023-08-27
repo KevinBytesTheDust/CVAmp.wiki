@@ -1,4 +1,6 @@
 ToDos:
+- increase timeout for kofi
+- light-weight instances spawning
 - give option for random auth_token selection on instance spawn
 - build auth_token + proxy pairs
 - do not use websocket irc, use python irc with auth_token. for reading chat, feedback if message sent and login confirmation.
