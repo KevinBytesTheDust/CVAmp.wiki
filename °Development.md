@@ -1,4 +1,5 @@
 ToDos:
+- check for phone verification banner, when trying to chat -> info in submenu
 - increase timeout for kofi
 - light-weight instances spawning
 - give option for random auth_token selection on instance spawn
