@@ -11,6 +11,9 @@ Zoomback works, but too much of the site shown (small viewport could trigger bot
 - With token spawn big for chat, without spawn small
 Done. Was already implemented.
 
+- double browser tab for webshare and the GitHub tutorial#
+Done.
+
 - Pyinstaller --windowed option to build macOS doubleclick executable
 
 - increase timeout (kofi supporter request)
@@ -18,7 +21,7 @@ Done. Doubled on retry.
 
 - build auth_token + proxy pairs -> https://github.com/jlplenio/crude-twitch-viewer-bot/discussions/152#discussioncomment-6526221
 
-- double browser tab for webshare and the GitHub tutorial
+
 
 - FAQ with e.g. raids explanation and tunnel error -> try with empty proxy_list txt
 - specify ads are not to be talked about
