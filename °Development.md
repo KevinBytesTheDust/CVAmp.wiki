@@ -14,6 +14,7 @@ Done. Was already implemented.
 - Pyinstaller --windowed option to build macOS doubleclick executable
 
 - increase timeout (kofi supporter request)
+Done. Doubled on retry.
 
 - build auth_token + proxy pairs -> https://github.com/jlplenio/crude-twitch-viewer-bot/discussions/152#discussioncomment-6526221
 
