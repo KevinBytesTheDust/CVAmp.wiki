@@ -21,10 +21,13 @@ Done. Doubled on retry.
 
 - build auth_token + proxy pairs -> https://github.com/jlplenio/crude-twitch-viewer-bot/discussions/152#discussioncomment-6526221
 
+- specify ads are not to be talked about
+This project was established to contribute to open-source collaboration and showcase the educational value of reverse engineering. Although its primary purpose is for learning and understanding, users must be aware that altering viewer metrics on platforms such as Twitch violates their Terms of Service and could lead to legal repercussions. We urge users to engage with this tool responsibly. Misuse is solely at your discretion and risk. Discussions promoting illegal activities will be promptly removed.
 
 
 - FAQ with e.g. raids explanation and tunnel error -> try with empty proxy_list txt
-- specify ads are not to be talked about
+
+
 
 - check for phone verification banner, when trying to chat -> info in submenu (kofi supporter request)
 
