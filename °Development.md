@@ -1,11 +1,20 @@
 ToDos:
 - Kick detected as base site and not kick?!
+Done.
+
 - Viewport smaller to see screen even if cookie banner not disappearing
+Zoomback works, but too much of the site shown
+
 - With token spawn big for chat, without spawn small
+Done. Was already implemented.
+
+- increase timeout (kofi supporter request)
+
+
 - FAQ with e.g. raids explanation and tunnel error -> try with empty proxy_list txt
 - specify ads are not to be talked about
 - check for phone verification banner, when trying to chat -> info in submenu (kofi supporter request)
-- increase timeout (kofi supporter request)
+
 - light-weight instances spawning
 - give option for random auth_token selection on instance spawn
 - build auth_token + proxy pairs -> https://github.com/jlplenio/crude-twitch-viewer-bot/discussions/152#discussioncomment-6526221
