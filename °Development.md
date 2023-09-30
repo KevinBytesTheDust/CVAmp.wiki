@@ -1,4 +1,5 @@
 ToDos:
+- FAQ with e.g. raids explanation and tunnel error -> try with empty proxy_list txt
 - specify ads are not to be talked about
 - check for phone verification banner, when trying to chat -> info in submenu (kofi supporter request)
 - increase timeout (kofi supporter request)
