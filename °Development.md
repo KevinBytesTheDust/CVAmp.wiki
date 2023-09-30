@@ -1,4 +1,5 @@
 ToDos:
+- Kick detected as base site and not kick?!
 - Viewport smaller to see screen even if cookie banner not disappearing
 - With token spawn big for chat, without spawn small
 - FAQ with e.g. raids explanation and tunnel error -> try with empty proxy_list txt
