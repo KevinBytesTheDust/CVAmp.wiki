@@ -1,3 +1,4 @@
+- use prime sub
 
 - Pyinstaller --windowed option to build macOS doubleclick executable
 
