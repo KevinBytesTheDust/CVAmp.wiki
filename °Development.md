@@ -1,3 +1,5 @@
+- persistent config and config tab
+
 - use prime sub
 
 - restart problematic instances with new proxy
