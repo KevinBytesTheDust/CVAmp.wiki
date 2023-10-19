@@ -1,5 +1,9 @@
 - use prime sub
 
+- restart problematic instances with new proxy
+
+- simulate fluctuation in viewer numbers by stopping and starting some instances
+
 - Pyinstaller --windowed option to build macOS doubleclick executable
 
 - clicking destroy one instance multiple e.g. 3 times, sends all commands to the latest and not e.g. last 3
