@@ -35,4 +35,4 @@ This project was established to contribute to open-source collaboration and show
 - Build after lint/black/pytest pass
 - dev_release_branch
 
-- Rebuild GUI with https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTabview
+- Do not rebuild GUI with https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTabview, because pyinstaller -onefile not supported
