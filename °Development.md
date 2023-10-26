@@ -1,3 +1,7 @@
+- Refresh timer in options tab on different timer, add tooltip say resource saver. same as Autochat start stop and frequency
+
+- taskbar icon
+
 - persistent config and config tab
 
 - use prime sub
