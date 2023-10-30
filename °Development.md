@@ -1,3 +1,5 @@
+- Diamond direct link to latest wiki kofi-page
+
 - Refresh timer in options tab on different timer, add tooltip say resource saver. same as Autochat start stop and frequency
 
 - taskbar icon
