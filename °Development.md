@@ -1,4 +1,4 @@
-- Every gotourl = twitch with origin header of "https://www.twitch.tv/directory" to look unsuspicious in general and stream statistics
+- Every gotourl = twitch with origin header of "https://www.twitch.tv/directory/all" to look unsuspicious in general and stream statistics
 
 - Diamond direct link to latest wiki kofi-page
 
