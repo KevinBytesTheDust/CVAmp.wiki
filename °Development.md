@@ -1,6 +1,4 @@
-- Every gotourl = twitch with origin header of "https://www.twitch.tv/directory/all" to look unsuspicious in general and stream statistics
-
-- Diamond direct link to latest wiki kofi-page
+- Fix the Linux version for ko-fi supporter. Pyinstaller is the culprit.
 
 - Refresh timer in options tab on different timer, add tooltip say resource saver. same as Autochat start stop and frequency
 
