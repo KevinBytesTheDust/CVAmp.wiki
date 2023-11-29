@@ -1,6 +1,5 @@
 - Fix the Linux version for ko-fi supporter. Pyinstaller is the culprit.
-
-- Refresh timer in options tab on different timer, add tooltip say resource saver. same as Autochat start stop and frequency
+- Status refresh on different timer in options tab, with tooltip "resource saver". 
 
 - taskbar icon
 
