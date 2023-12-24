@@ -1,3 +1,4 @@
+- test with edge to see what breaks
 - raid fix
 - auto follow
 - Fix the Linux version for ko-fi supporter. Pyinstaller is the culprit.
