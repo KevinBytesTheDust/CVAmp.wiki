@@ -1,3 +1,5 @@
+- raid fix
+- auto follow
 - Fix the Linux version for ko-fi supporter. Pyinstaller is the culprit.
 - Status refresh on different timer in options tab, with tooltip "resource saver". 
 
