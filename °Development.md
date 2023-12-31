@@ -1,3 +1,4 @@
+- screenshot with low cpu option: reenable video player for screenshot and then disable again (to see e.g. error message or buffering)
 - Check if network error #2000 "click here to reload player" is on-screen. Try 3 times and then back off.
 - shutdown detected instances, checkbox
 - test with edge to see what breaks
