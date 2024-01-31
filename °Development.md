@@ -1,4 +1,4 @@
-- Restart timer, increase interval in between -> less cpu, but more ram leak is ok
+- Restart timer range selection in GUI, increase interval in between -> less cpu, but more ram leak is ok
 - screenshot with low cpu option: reenable video player for screenshot and then disable again (to see e.g. error message or buffering)
 - Check if network error #2000 "click here to reload player" is on-screen. Try 3 times and then back off.
 - shutdown detected instances, checkbox
