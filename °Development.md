@@ -1,5 +1,6 @@
-- low-cpu mode breaks the chat functionality?
 - unix/macOS fix by pinning the correct pyinstaller version
+- site support for chzzk.naver.com for kofi supporter
+- low-cpu mode breaks the chat functionality?
 - Restart timer range selection in GUI, increase interval in between -> less cpu, but more ram leak is ok
 - screenshot with low cpu option: reenable video player for screenshot and then disable again (to see e.g. error message or buffering)
 - Check if network error #2000 "click here to reload player" is on-screen. Try 3 times and then back off.
