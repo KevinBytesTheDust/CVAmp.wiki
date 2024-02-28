@@ -1,5 +1,4 @@
-- unix/macOS fix by pinning the correct pyinstaller version
-- site support for chzzk.naver.com for kofi supporter
+- site support for chzzk.naver.com for kofi supporter (lower quality select and status boxes support)
 - low-cpu mode breaks the chat functionality?
 - Restart timer range selection in GUI, increase interval in between -> less cpu, but more ram leak is ok
 - screenshot with low cpu option: reenable video player for screenshot and then disable again (to see e.g. error message or buffering)
