@@ -1,3 +1,4 @@
+- save settings for future startups
 - site support for chzzk.naver.com for kofi supporter (lower quality select and status boxes support)
 - low-cpu mode breaks the chat functionality?
 - Restart timer range selection in GUI, increase interval in between -> less cpu, but more ram leak is ok
