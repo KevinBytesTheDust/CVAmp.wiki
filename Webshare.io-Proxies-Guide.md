@@ -7,12 +7,6 @@ Navigate to the Proxy Plans and order one of the three recommended proxy plans f
 
 ### Choose one of two Webshare.io Proxy plans (updated 2024.03.16)
 
-<details open>
-  <summary><b style="font-size: 10em;">- Minimum, not all viewers will count. (~$9/month)</b></summary>
-  World!
-</details>
-
-
 #### - Minimum plan, not all viewers will count. (~$9/month)
 1. Proxy Type: **Datacenter - Shared**  
 2. Number of Proxies: 100 proxies, to balance uncounted viewers.
