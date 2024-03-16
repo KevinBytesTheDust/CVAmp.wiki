@@ -1,6 +1,12 @@
-## Recommended and tested proxies to use for this tool
+## Receive 10 free proxies to test the tool
 
-Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g).
+1. Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g) and receive 10 free proxies to try if the tool works for you and your system.
+2. [Download proxy list](#download-your-proxy_listtxt) and test your free proxies.  
+
+These trial proxies will only work for a small amount of time due to traffic restrictions.
+
+## Recommended and tested proxies to use for this tool
+When you successfully tested the tool and the proxies, feel free to upgrade your plan.
 Navigate to the Proxy Plans and order one of the three recommended proxy plans from below.  
 
 ![image](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/6307417b-5237-4235-a0ea-7612662af4ef)
