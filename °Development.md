@@ -1,3 +1,4 @@
+- youtube viewport set
 - save settings for future startups
 - low-cpu mode breaks the chat functionality?
 - Add "Get Proxies" tab
