@@ -1,3 +1,4 @@
+- bot detected border around instances boxes
 - youtube viewport set
 - save settings for future startups
 - low-cpu mode breaks the chat functionality?
