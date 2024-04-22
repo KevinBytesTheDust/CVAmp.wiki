@@ -1,3 +1,4 @@
+- twitch streaming quality detection, with color codes red 1080p, green 160p
 - bot detected border around instances boxes
 - youtube viewport set
 - save settings for future startups
