@@ -1,3 +1,4 @@
+- kick auth, chat, follow investigation (supporter request)
 - Low cpu mode works and my viewers counted when running for more than one hour.
 - The memory leak seems to be gone — instances hover around ~350mb. Maybe this is a side effect of when I updated all used packages at v7. So I would recommend leaving auto-start off to reduce CPU load.
 - I saw increased bot-detected flags during testing. As all instances use the same user-agent with v8, I suspect that this flag is primarily dependent on the quality of the proxy.
