@@ -1,3 +1,4 @@
+- imposter
 - kick auth, chat, follow investigation (supporter request)
 - Low cpu mode works and my viewers counted when running for more than one hour.
 - The memory leak seems to be gone — instances hover around ~350mb. Maybe this is a side effect of when I updated all used packages at v7. So I would recommend leaving auto-start off to reduce CPU load.
