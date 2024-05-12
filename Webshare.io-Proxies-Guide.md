@@ -14,21 +14,24 @@ Navigate to the Proxy Plans and order one of the three recommended proxy plans l
 
 ### Choose One of the Following Webshare.io Proxy Plans (Updated 2024.03.16)
 
-#### - Minimum Plan (Not all viewers will count, ~$9/month)
+#### - Minimum Plan (~$9/month)
+Possible concerns: Not all viewers will count, unsuccessful follow, raids, site access)
 1. Proxy Type: **Datacenter - Shared**
 2. Number of Proxies: 100 proxies, to balance uncounted viewers.
 3. Location: Allocate all proxies in the region closest to you.
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable both High Concurrency and High-Priority Network.
 
-#### - Medium Plan (All viewers should count, ~$22/month)
+#### - Medium Plan (~$22/month)
+Possible concerns: None, everything should work!
 1. Proxy Type: **Static Residential - Premium**
 2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
 3. Location: Allocate all proxies in the region closest to you.
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable High Concurrency, if you go higher than 50 viewers.
 
-#### - Optimum Plan (All viewers will count, ~$45/month)
+#### - Optimum Plan (~$45/month)
+Possible concerns: None, everything should work!
 1. Proxy Type: **Static Residential - Private**
 2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
 3. Location: Allocate all proxies in the region closest to you.
