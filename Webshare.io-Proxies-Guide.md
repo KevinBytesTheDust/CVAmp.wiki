@@ -15,7 +15,7 @@ Navigate to the Proxy Plans and order one of the three recommended proxy plans l
 ### Choose One of the Following Webshare.io Proxy Plans (Updated 2024.03.16)
 
 #### - Minimum Plan (~$9/month)
-Possible concerns: Not all viewers will count, unsuccessful follow, raids, site access)
+Possible concerns: Not all viewers will count, unsuccessful follow, raids, cloudflare blocks)
 1. Proxy Type: **Datacenter - Shared**
 2. Number of Proxies: 100 proxies, to balance uncounted viewers.
 3. Location: Allocate all proxies in the region closest to you.
