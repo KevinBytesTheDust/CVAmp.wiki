@@ -1,3 +1,4 @@
+- click chest if visible on loop
 - favorite model
 - imposter
 - kick auth, chat, follow investigation (supporter request)
