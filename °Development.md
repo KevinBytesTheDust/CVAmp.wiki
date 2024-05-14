@@ -1,3 +1,4 @@
+- available quality of stream, maybe via pulled via basic graphgql repo stared
 - click chest if visible on loop
 - favorite model
 - imposter
