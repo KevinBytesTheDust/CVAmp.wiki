@@ -1,6 +1,7 @@
+- 
+- gh promo tabs for ko-fi
 - available quality of stream, maybe via pulled via basic graphgql repo stared
 - click chest if visible on loop
-- favorite model
 - imposter
 - kick auth, chat, follow investigation (supporter request)
 - Low cpu mode works and my viewers counted when running for more than one hour.
