@@ -22,6 +22,8 @@ Possible concerns: Not all viewers will count, unsuccessful follow/raids, cloudf
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable both High Concurrency and High-Priority Network.
 
+Check it out here: [Webshare.io datacenter proxies](https://www.webshare.io/proxy-server?referral_code=w6nfvip4qp3g)
+
 #### - Medium Plan (~$22/month)
 Possible concerns: None, everything should work!
 1. Proxy Type: **Static Residential - Premium**
@@ -29,6 +31,8 @@ Possible concerns: None, everything should work!
 3. Location: Allocate all proxies in the region closest to you.
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable High Concurrency, if you go higher than 50 viewers.
+
+Check it out here: [Webshare.io residential proxies](https://www.webshare.io/static-residential-proxy?referral_code=w6nfvip4qp3g)
 
 #### - Optimum Plan (~$45/month)
 Possible concerns: None, everything should work!
@@ -38,6 +42,7 @@ Possible concerns: None, everything should work!
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable High Concurrency, if you go higher than 50 viewers.
 
+Check it out here: [Webshare.io residential proxies](https://www.webshare.io/static-residential-proxy?referral_code=w6nfvip4qp3g)
 
 _Note: Please do not forget to cancel your subscription if you no longer use it._
 
