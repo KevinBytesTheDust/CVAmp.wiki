@@ -1,4 +1,4 @@
-- 
+- browser.version automation, scrap user-agents
 - gh promo tabs for ko-fi
 - available quality of stream, maybe via pulled via basic graphgql repo stared
 - click chest if visible on loop
