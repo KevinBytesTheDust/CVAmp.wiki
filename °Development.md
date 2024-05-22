@@ -1,3 +1,4 @@
+- block twitch password connection, if token not provided
 - use twitch gql for info gathering
 https://github.com/rdavydov/Twitch-Channel-Points-Miner-v2/blob/63b8e77d4666628d07f9737fa5684ecd7f1453ae/TwitchChannelPointsMiner/constants.py#L49
 - browser.version automation, scrap user-agents
