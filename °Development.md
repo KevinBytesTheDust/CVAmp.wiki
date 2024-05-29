@@ -1,3 +1,4 @@
+- restarts every 10 minutes * instance_count could really cause many passport hits. fix ram issue or restart timer change option
 - add more initial logging, like version 
 - chrome instances are not cleaned up correctly and pollute the host system
 - index out of range error
