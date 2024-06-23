@@ -1,3 +1,5 @@
+- click chest if visible on in status check loop, enable checkbox
+
 - kick auth biggest cookie copy and value again for kick_session, 1month valid
 - restarts every 10 minutes * instance_count could really cause many passport hits. fix ram issue or restart timer change option
 - chrome instances are not cleaned up correctly and pollute the host system
@@ -7,11 +9,9 @@ https://github.com/rdavydov/Twitch-Channel-Points-Miner-v2/blob/63b8e77d4666628d
 - user-agent from browser -> browser.version, scrap user-agents
 - gh promo tabs for ko-fi
 - available quality of stream, maybe via pulled via basic graphgql repo stared
-- click chest if visible on loop
 - kick auth, chat, follow investigation (supporter request)
 - Low cpu mode works and my viewers counted when running for more than one hour.
 - bot detected border around instances boxes
-- youtube viewport set
 - save settings for future startups
 - low-cpu mode breaks the chat functionality?
 - Add "Get Proxies" tab
