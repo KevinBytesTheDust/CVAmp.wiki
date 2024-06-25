@@ -1,3 +1,4 @@
+- log the specific error that comes up in the console and results in the bot detected flag
 - click chest if visible on in status check loop, enable checkbox
 
 - kick auth biggest cookie copy and value again for kick_session, 1month valid
