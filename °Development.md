@@ -1,3 +1,4 @@
+- phone verification detection
 - low cpu mode for more platforms like chzzk (supporter)
 - kick 18+ banner click
 - log the specific error that comes up in the console and results in the bot detected flag
