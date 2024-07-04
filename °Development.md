@@ -1,3 +1,4 @@
+- powerapps block via css or block javascript trigger
 - phone verification detection
 - low cpu mode for more platforms like chzzk (supporter)
 - kick 18+ banner click
