@@ -1,3 +1,4 @@
+- youtube "buy premium" popup
 - facebook possible?
 - power-ups block via css or block javascript trigger, see supporter DM
 - phone verification detection
