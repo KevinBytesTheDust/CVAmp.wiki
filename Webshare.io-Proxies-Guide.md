@@ -1,6 +1,6 @@
 ## Receive 10 Free Proxies to Test the Tool
 
-1. Create an account on [https://www.webshare.io](https://www.webshare.io/?referral_code=w6nfvip4qp3g) and receive 10 free proxies to try if the tool works for you and your system.
+1. Create an account on [https://www.webshare.io](https://blueloperlabs.ch/proxy/wf) and receive 10 free proxies to try if the tool works for you and your system.
 2. [Download proxy list](#download-your-proxy_listtxt) and test your free proxies.
 
 _Note: These trial proxies will only work for a small amount of time due to traffic restrictions._
@@ -22,7 +22,7 @@ Possible concerns: Not all viewers will count, unsuccessful follow/raids, cloudf
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable both High Concurrency and High-Priority Network.
 
-Check it out here: [Webshare.io datacenter proxies](https://www.webshare.io/proxy-server?referral_code=w6nfvip4qp3g)
+Check it out here: [Webshare.io datacenter proxies](https://blueloperlabs.ch/proxy/wf)
 
 #### - Medium Plan (~$22/month)
 Possible concerns: None, everything should work!
@@ -32,7 +32,7 @@ Possible concerns: None, everything should work!
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable High Concurrency, if you go higher than 50 viewers.
 
-Check it out here: [Webshare.io residential proxies](https://www.webshare.io/static-residential-proxy?referral_code=w6nfvip4qp3g)
+Check it out here: [Webshare.io residential proxies](https://blueloperlabs.ch/proxy/wf)
 
 #### - Optimum Plan (~$45/month)
 Possible concerns: None, everything should work!
@@ -42,7 +42,7 @@ Possible concerns: None, everything should work!
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable High Concurrency, if you go higher than 50 viewers.
 
-Check it out here: [Webshare.io residential proxies](https://www.webshare.io/static-residential-proxy?referral_code=w6nfvip4qp3g)
+Check it out here: [Webshare.io residential proxies](https://blueloperlabs.ch/proxy/wf)
 
 _Note: Please do not forget to cancel your subscription if you no longer use it._
 
