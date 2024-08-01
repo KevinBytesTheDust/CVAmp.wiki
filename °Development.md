@@ -1,3 +1,6 @@
+- detect selected and issue warning regarding cpu,ram,traffic for proxy and www-provider
+- css_ban.json for my bans and users to build their own list
+- toggle in twitch player options to disable events when chat is hidden
 - customizable referer, one file per supported page, randomized, natural looking
 - youtube "buy premium" popup
 - facebook possible?
