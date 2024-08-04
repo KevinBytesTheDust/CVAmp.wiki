@@ -1,16 +1,16 @@
-- detect selected and issue warning regarding cpu,ram,traffic for proxy and www-provider
 - css_ban.json for my bans and users to build their own list
-- toggle in twitch player options to disable events when chat is hidden
-- customizable referer, one file per supported page, randomized, natural looking
 - youtube "buy premium" popup
-- facebook possible?
 - power-ups block via css or block javascript trigger, see supporter DM for the full list of todos
+- kick 18+ banner click
+- toggle in twitch player options to disable events when chat is hidden
+
+- detect selected and issue warning regarding cpu,ram,traffic for proxy and www-provider
+- customizable referer, one file per supported page, randomized, natural looking
+- facebook possible?
 - phone verification detection
 - low cpu mode for more platforms like chzzk (supporter)
-- kick 18+ banner click
 - log the specific error that comes up in the console and results in the bot detected flag
 - click chest if visible on in status check loop, enable checkbox
-
 - kick auth biggest cookie copy and value again for kick_session, 1month valid
 - restarts every 10 minutes * instance_count could really cause many passport hits. fix ram issue or restart timer change option
 - chrome instances are not cleaned up correctly and pollute the host system
