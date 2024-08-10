@@ -1,3 +1,4 @@
+- increase time on auto chat, 1hour?
 - css_ban.json for my bans and users to build their own list
 - youtube "buy premium" popup
 - power-ups block via css or block javascript trigger, see supporter DM for the full list of todos
