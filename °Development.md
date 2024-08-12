@@ -1,9 +1,5 @@
+- remove auto-fast forwards for youtube on free and kofi
 - increase time on auto chat, 1hour?
-- css_ban.json for my bans and users to build their own list
-- youtube "buy premium" popup
-- power-ups block via css or block javascript trigger, see supporter DM for the full list of todos
-- kick 18+ banner click
-- toggle in twitch player options to disable events when chat is hidden
 
 - detect selected and issue warning regarding cpu,ram,traffic for proxy and www-provider
 - customizable referer, one file per supported page, randomized, natural looking
