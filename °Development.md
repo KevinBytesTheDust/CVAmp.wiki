@@ -1,3 +1,6 @@
+- proxy-ipv4.com 
+- rotating proxy
+
 - remove auto-fast forwards for youtube on free and kofi
 - increase time on auto chat, 1hour?
 
