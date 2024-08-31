@@ -1,3 +1,5 @@
+- new mature banner, language trigger?
+- low cpu does not count viewers? remove?
 - log tool version first line
 - proxy-ipv4.com 
 - rotating proxy
