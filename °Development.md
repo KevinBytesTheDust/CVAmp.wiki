@@ -1,4 +1,4 @@
-- new mature banner, language trigger?
+- new mature banner, language trigger? 2 sec wait not long enough?
 - low cpu does not count viewers? remove?
 - log tool version first line
 - proxy-ipv4.com 
