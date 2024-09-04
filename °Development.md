@@ -1,3 +1,4 @@
+- add hhmm to console window
 - new mature banner, language trigger? 2 sec wait not long enough?
 - low cpu does not count viewers? remove?
 - log tool version first line
