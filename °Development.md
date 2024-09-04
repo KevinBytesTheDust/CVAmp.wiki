@@ -1,3 +1,4 @@
+- bake in webshare, on off switch, manual auto toggle, can get % error to notify users?
 - add hhmm to console window
 - new mature banner, language trigger? 2 sec wait not long enough?
 - low cpu does not count viewers? remove?
