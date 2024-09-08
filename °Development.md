@@ -3,6 +3,7 @@
 - new mature banner, language trigger? 2 sec wait not long enough?
 - low cpu does not count viewers? remove?
 - log tool version first line
+- index out of range error fix, but strange case
 - proxy-ipv4.com 
 - rotating proxy
 
