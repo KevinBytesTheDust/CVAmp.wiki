@@ -1,19 +1,8 @@
 - bake in webshare, on off switch, manual auto toggle, can get % error to notify users? remaining traffic
-x- add hhmm to console window
-x- new mature banner, language trigger? 2 sec wait not long enough?
 - low cpu does not count viewers? remove?
-x- log tool version first line
-x- index out of range error fix, but strange case
-x- reduced detection
-x- logged out graphgq error in logs
+- logged out graphgq error in logs
 - proxy-ipv4.com 
 - rotating proxy
-x - random chatter option
-
-- speedup twitch start, by finding all 
-
-x- remove auto-fast forwards for youtube on free and kofi
-x- increase time on auto chat, 1hour?
 
 - detect selected and issue warning regarding cpu,ram,traffic for proxy and www-provider
 - customizable referer, one file per supported page, randomized, natural looking
