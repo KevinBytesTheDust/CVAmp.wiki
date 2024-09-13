@@ -1,3 +1,5 @@
+- interval text box alternatives for ease of use
+- prevent one instance to send two message in a row
 - chat hotkey with specific messages for specific events (bosskills)
 
 - bake in webshare, on off switch, manual auto toggle, can get % error to notify users? remaining traffic
