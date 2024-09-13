@@ -1,3 +1,5 @@
+- chat hotkey with specific messages for specific events (bosskills)
+
 - bake in webshare, on off switch, manual auto toggle, can get % error to notify users? remaining traffic
 - low cpu does not count viewers? remove?
 - logged out graphgq error in logs
