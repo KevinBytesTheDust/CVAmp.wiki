@@ -1,5 +1,5 @@
 
-- [proxyscrape 50%](https://proxyscrape.com/products/premium#pricing) proxy-ipv4.com + 
+- [proxyscrape $25 unlimited traffic 50%](https://proxyscrape.com/products/premium#pricing) proxy-ipv4.com + 
 
 
 - interval text box alternatives for ease of use
