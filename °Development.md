@@ -1,3 +1,7 @@
+
+- [proxyscrape 50%](https://proxyscrape.com/products/premium#pricing) proxy-ipv4.com + 
+
+
 - interval text box alternatives for ease of use
 - prevent one instance to send two message in a row
 - chat hotkey with specific messages for specific events (bosskills)
@@ -5,7 +9,6 @@
 - bake in webshare, on off switch, manual auto toggle, can get % error to notify users? remaining traffic
 - low cpu does not count viewers? remove?
 - logged out graphgq error in logs
-- proxy-ipv4.com + proxyscrape 
 - rotating proxy
 
 - detect selected and issue warning regarding cpu,ram,traffic for proxy and www-provider
