@@ -1,9 +1,8 @@
 - Chzzk mature banner
+- prevent one instance to send two message in a row, random chat and random chatter both
 - [proxyscrape $25 unlimited traffic 50%](https://proxyscrape.com/products/premium#pricing) proxy-ipv4.com + 
 
-
 - interval text box alternatives for ease of use
-- prevent one instance to send two message in a row
 - chat hotkey with specific messages for specific events (bosskills)
 
 - bake in webshare, on off switch, manual auto toggle, can get % error to notify users? remaining traffic
