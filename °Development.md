@@ -1,5 +1,5 @@
 -https://www.pythontutorial.net/wp-content/uploads/2020/12/Tkinter-Treeview-Tabular-Data.png
-- yaml to enter referrer, e.g. instead of giftcard
+- yaml to enter referrer, e.g. instead of static referer = "https://www.twitch.tv/directory/all"
 - Chzzk mature banner
 - prevent one instance to send two message in a row, random chat and random chatter both
 - [proxyscrape $25 unlimited traffic 50%](https://proxyscrape.com/products/premium#pricing) proxy-ipv4.com + 
