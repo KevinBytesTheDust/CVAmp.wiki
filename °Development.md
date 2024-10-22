@@ -1,3 +1,4 @@
+- yaml to enter referrer, e.g. instead of giftcard
 - Chzzk mature banner
 - prevent one instance to send two message in a row, random chat and random chatter both
 - [proxyscrape $25 unlimited traffic 50%](https://proxyscrape.com/products/premium#pricing) proxy-ipv4.com + 
