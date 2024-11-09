@@ -5,6 +5,12 @@
 
 _Note: These trial proxies will only work for a small amount of time due to traffic restrictions._
 
+## Unlimited traffic 
+
+As you pay for traffic at webshare, you can try unlimited traffic through [this new proxy provider proxyscrape](https://blueloperlabs.ch/proxy-ps/tf).  
+1000 proxies with unlimited traffic for $25/month. Please be aware that some proxies do not work and minimal manual labor is needed to filter them.  
+Otherwise continue with the solid webshare plans below.
+
 ## Recommended and Tested Proxies to Use With This Tool
 
 Once you have successfully tested the tool and the proxies, consider upgrading your plan.  
