@@ -12,10 +12,10 @@ Navigate to the Proxy Plans and order one of the three recommended proxy plans l
 
 ![image](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/6307417b-5237-4235-a0ea-7612662af4ef)
 
-### Choose One of the Following Webshare.io Proxy Plans (Updated 2024.03.16)
+### Choose One of the Following Webshare.io Proxy Plans (Updated 2024.11.09)
 
 #### - Minimum Plan (~$9/month)
-Possible concerns: Not all viewers will count, unsuccessful follow/raids, cloudflare blocks)
+Possible concerns: Not all viewers will count, nsuccessful follow/raids, cloudflare blocks.
 1. Proxy Type: **Datacenter - Shared**
 2. Number of Proxies: 100 proxies, to balance uncounted viewers.
 3. Location: Allocate all proxies in the region closest to you.
@@ -25,8 +25,8 @@ Possible concerns: Not all viewers will count, unsuccessful follow/raids, cloudf
 Check it out here: [Webshare.io datacenter proxies](https://blueloperlabs.ch/proxy/wf)
 
 #### - Medium Plan (~$22/month)
-Possible concerns: None, everything should work!
-1. Proxy Type: **Static Residential - Premium**
+Possible concerns: All viewer will count, but possibility for unsuccessful follow/raids.
+1. Proxy Type: **Static Residential - Shared**
 2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
 3. Location: Allocate all proxies in the region closest to you.
 4. Bandwidth Limit: 1000 GB should suffice.
@@ -34,7 +34,7 @@ Possible concerns: None, everything should work!
 
 Check it out here: [Webshare.io residential proxies](https://blueloperlabs.ch/proxy/wf)
 
-#### - Optimum Plan (~$45/month)
+#### - Optimum Plan (~$50/month)
 Possible concerns: None, everything should work!
 1. Proxy Type: **Static Residential - Private**
 2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
