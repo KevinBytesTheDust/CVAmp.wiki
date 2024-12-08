@@ -1,6 +1,7 @@
 ## Receive 10 Free Proxies to Test the Tool
 
-1. Create an account on [https://www.webshare.io](https://blueloperlabs.ch/proxy/wf) and receive 10 free proxies to try if the tool works for you and your system.
+1. Create an account on [https://www.webshare.io](https://blueloperlabs.ch/proxy/wf) and receive 10 free proxies to try if the tool works for you and your system.  
+Additionally, get 10% off your first proxy purchase at [https://www.webshare.io](https://blueloperlabs.ch/proxy/wf), if you are happy with your 10 free proxies.
 2. [Download proxy list](#download-your-proxy_listtxt) and test your free proxies.
 
 _Note: These trial proxies will only work for a small amount of time due to traffic restrictions._
@@ -28,7 +29,7 @@ Possible concerns: Not all viewers will count, nsuccessful follow/raids, cloudfl
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable both High Concurrency and High-Priority Network.
 
-Check it out here: [Webshare.io datacenter proxies](https://blueloperlabs.ch/proxy/wf)
+Check it out here: [Webshare.io datacenter proxies + 10% discount on your first purchase](https://blueloperlabs.ch/proxy/wf)
 
 #### - Medium Plan (~$22/month)
 Possible concerns: All viewer will count, but possibility for unsuccessful follow/raids.
@@ -38,7 +39,7 @@ Possible concerns: All viewer will count, but possibility for unsuccessful follo
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable High Concurrency, if you go higher than 50 viewers.
 
-Check it out here: [Webshare.io residential proxies](https://blueloperlabs.ch/proxy/wf)
+Check it out here: [Webshare.io residential proxies + 10% discount on your first purchase](https://blueloperlabs.ch/proxy/wf)
 
 #### - Optimum Plan (~$50/month)
 Possible concerns: None, everything should work!
@@ -48,7 +49,7 @@ Possible concerns: None, everything should work!
 4. Bandwidth Limit: 1000 GB should suffice.
 5. Enable High Concurrency, if you go higher than 50 viewers.
 
-Check it out here: [Webshare.io residential proxies](https://blueloperlabs.ch/proxy/wf)
+Check it out here: [Webshare.io residential proxies + 10% discount on your first purchase](https://blueloperlabs.ch/proxy/wf)
 
 _Note: Please do not forget to cancel your subscription if you no longer use it._
 
