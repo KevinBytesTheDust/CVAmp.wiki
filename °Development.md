@@ -1,3 +1,4 @@
+- webshare changes
 - kick mature banner
 - kick screenshot: waiting for fonts to load 
 - https://www.pythontutorial.net/wp-content/uploads/2020/12/Tkinter-Treeview-Tabular-Data.png
