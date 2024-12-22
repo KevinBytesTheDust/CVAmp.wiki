@@ -1,3 +1,4 @@
+- low cpu, user-managed referrers, kick auth, nothing
 - kick screenshot: waiting for fonts to load 
 - https://www.pythontutorial.net/wp-content/uploads/2020/12/Tkinter-Treeview-Tabular-Data.png
 - yaml to enter referrer, e.g. instead of static referer = "https://www.twitch.tv/directory/all"
