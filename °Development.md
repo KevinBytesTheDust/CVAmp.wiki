@@ -1,5 +1,6 @@
 ? ram cpu usage, memory leak
 
+- service;issue_message;AutoChat: when no token exsit
 - follow timer
 - kick screenshot: waiting for fonts to load 
 
