@@ -1,5 +1,6 @@
 ? ram cpu usage, memory leak
 
+- follow timer
 - kick screenshot: waiting for fonts to load 
 
 - low cpu, user-managed referrers, kick auth, nothing
