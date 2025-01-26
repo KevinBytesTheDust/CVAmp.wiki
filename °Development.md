@@ -1,3 +1,7 @@
+- redeem stuff
+- screenshot as popup, care cleanup
+- manager check in timer setting, to improve performance
+
 ? ram cpu usage, memory leak
 
 - service;issue_message;AutoChat: when no token exsit
