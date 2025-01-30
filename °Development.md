@@ -1,3 +1,4 @@
+- chzzik viewers do not increase
 - somehow / somehwere explain basic stuff, like right mouse button and follow option
 - allow for tokens without proxies
 - redeem stuff
