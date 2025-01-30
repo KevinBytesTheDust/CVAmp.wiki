@@ -1,3 +1,4 @@
+- allow for tokens without proxies
 - redeem stuff
 - screenshot as popup, care cleanup
 - manager check in timer setting, to improve performance
