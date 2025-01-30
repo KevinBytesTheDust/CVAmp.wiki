@@ -1,3 +1,4 @@
+- somehow / somehwere explain basic stuff, like right mouse button and follow option
 - allow for tokens without proxies
 - redeem stuff
 - screenshot as popup, care cleanup
