@@ -1,3 +1,4 @@
+- newest ubuntu version for free and supporter
 - offer test version with old headless binary to see up to 50 reduced ressorce usage
 - "chat is only for verified accounts" check
 - chzzik viewers do not increase
