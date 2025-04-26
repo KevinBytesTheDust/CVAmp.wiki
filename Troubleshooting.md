@@ -6,7 +6,7 @@ You can force instances to restart or take a screenshot, too. See [Advanced-feat
 
 ## Take a look into the logs
 
-When you use the tool, a log file named "ctvb.log" is created in the root folder. Open it with a text editor and check 
+When you use the tool, a log file named "cvamp.log" is created in the root folder. Open it with a text editor and check 
 1. Are there any error, and what could they mean @Dr.Google?
 2. Did my instances start, restart and stop correctly?
 3. Are my instances using the correct proxies from the proxy_list.txt?
