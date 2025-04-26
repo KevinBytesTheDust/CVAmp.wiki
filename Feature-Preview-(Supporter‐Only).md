@@ -13,7 +13,7 @@ Welcome to the Feature Preview documentation for **Crude Viewer Amplifier** (CVA
 **How to Obtain & Use Twitch Tokens:**
 1. **Open** an incognito/private browser window.
 2. **Sign Up** or **Log In** to a new Twitch account.
-3. **Grab Your Token**: Follow the steps at [Twitch-DL auth-token tutorial](https://twitch-dl.bezdomni.net/commands/download.html#downloading-subscriber-only-vods).
+3. **Grab Your Token**: Follow the steps at [Twitch-DL auth-token tutorial](https://twitch-dl.bezdomni.net/authentication.html).
 4. **Do Not Logout**: Closing the window preserves token validity; logging out invalidates it.
 5. **Save Tokens**: Paste each token on its own line in `config/twitch_token_list.txt`.
 
