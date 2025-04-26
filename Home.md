@@ -8,9 +8,10 @@ Supporters receive an **exclusive preview** of advanced features — Twitch logi
 ### 🔹 Quick Start
 
 1. **Extract** the ZIP file to your desired folder.  
-2. **Configure Proxies**: Add your **private** proxies to `proxy/proxy_list.txt`. For trusted proxies:  
-   - Purchase [here](https://blueloperlabs.ch/proxy/wf)  
-   - Follow the [Webshare.io Proxies Guide](https://github.com/KevinBytesTheDust/CVAmp/wiki/Webshare.io-Proxies-Guide)  
+2. **Configure Proxies**: Provide your own private proxies or follow our comprehensive [Proxies Guide](https://github.com/KevinBytesTheDust/CVAmp/wiki/Webshare.io-Proxies-Guide).
+
+   Get **10 free proxies** for testing and **10% off** your first purchase at [Webshare.io](https://blueloperlabs.ch/proxy/wf).
+
 3. **Launch** the executable and wait for the GUI to load.  
 4. **Spawn Instances**: Be patient—if instances crash or buffer excessively, your hardware, network, or proxies may be struggling.
 
