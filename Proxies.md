@@ -1,7 +1,7 @@
 # Configure Proxies
 
 Add your proxies to proxy/proxy_list.txt.  
-For proxise without a username and password, use the following format: `ip:port::`
+For proxies without a username and password, use the following format: `ip:port::`
 
 The _Proxies available_ counter in the tool shows how many valid proxies were found in the proxy_list.txt.
 
