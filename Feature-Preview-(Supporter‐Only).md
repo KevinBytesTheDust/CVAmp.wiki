@@ -27,7 +27,7 @@ Usage in CVAmp:
 
 ## 2. Instance Context Menu
 
-*Quick Twitch-specific actions available via right-click on an instance box.*
+*Quick actions available via right-click on an instance box.*
 
 ![image](https://github.com/user-attachments/assets/d6b28462-29e8-484a-bbf8-0bb471240c1f)
 
@@ -37,10 +37,10 @@ Usage in CVAmp:
 | **Refresh**        | Reload the instance.                                                              |
 | **Restart**        | Completely restart this instance.                                         |
 | **Kill**           | Force-close the instance.                                                         |
-| **Screenshot**     | Capture and save the current view to disk, popup will op                          |
+| **Screenshot**     | Capture and save the current view to disk, popup will open automatically.                        |
 | **Follow**         | Have this instance follow the current Twitch channel immediately.                 |
-| **Ads-Seen Flag**  | True if this instance has ever encountered an ad in this lifetime            |
-| **Bot-Detect Flag**| True if Twitch encountered any errors. This does not have to mean bad things!                                              |
+| **Ads-Seen Flag**  | True if this instance has ever encountered an ad in his lifetime            |
+| **Bot-Detect Flag**| True if Twitch encountered any errors. This does not necessarily mean something bad.                                              |
 
 *Note: Right-click the blue instance box to access these options.*
 
