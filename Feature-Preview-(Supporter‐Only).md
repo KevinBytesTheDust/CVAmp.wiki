@@ -42,6 +42,8 @@ Usage in CVAmp:
 
 *Note: Right-click the blue instance box to access these options.*
 
+---
+
 ## 3. Twitch Chat, Auto-Chat & Follow
 
 - **Manual Chat:**
@@ -57,6 +59,17 @@ Usage in CVAmp:
   2. Choose **Follow** to have that instance follow the current channel immediately.
 
 ---
+
+## 4. Custom Element Hiding (`hidden_css.yaml`)
+
+*CVAmp can hide page elements to improve performance and declutter your view.*
+
+1. Open `config/hidden_css.yaml`.
+2. Under each platform key (e.g., `twitch`, `kick`), list CSS selectors to hide.
+3. Save and restart CVAmp—hidden elements will no longer render.
+
+> **Tip:** Use your browser's dev tools to identify and test selectors quickly.
+
 
 
 
