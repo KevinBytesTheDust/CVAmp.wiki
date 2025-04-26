@@ -62,7 +62,7 @@ Usage in CVAmp:
 
 ## 4. Kick.com Support
 
-*CVAmp supports Kick.com viewer instances.*
+*CVAmp Feature Previews support Kick.com viewer instances.*
 
 Configure high-quality private proxies (e.g. from [Webshare.io](https://blueloperlabs.ch/proxy/wf)) in `config/proxy_list.txt` to bypass Cloudflare, then select **Kick.com** as the platform.
 
