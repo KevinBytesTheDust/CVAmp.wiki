@@ -1,24 +1,50 @@
-Disclaimer: For educational purpose only!
+🚧 **Base Version** 🚧  
+Welcome to the base version of **Crude Viewer Amplifier**! This release provides the core functionality to get you up and running.
 
-### Quick tutorial
-1. Extract zip file to a folder.
-2. Add your **private** proxies to proxy/proxy_list.txt. Buy trusted proxies [here](https://blueloperlabs.ch/proxy/wf) or follow the [Webshare.io Proxies Guide](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Webshare.io-Proxies-Guide).
-3. Start executable and wait for the GUI to appear.
-4. Spawn instances patiently.
+Supporters receive an **exclusive preview** of advanced features — Twitch login, auto-chat, roadmap shaping, and more — well ahead of public release. Become a [[:gem: Supporter & Feature Tester](https://blueloperlabs.ch/supporter/wf)](https://blueloperlabs.ch/supporter/wf) to access these preview builds!
 
-If instances are dying or buffering too much, your system/bandwidth/proxy is struggling.
+---
 
-### Detailed tutorial
+### 🔹 Quick Start
 
-For a more detailed tutorial, please browse through the [Detailed Tutorial](https://github.com/jlplenio/crude-twitch-viewer-bot/wiki/Detailed-Tutorial).
+1. **Extract** the ZIP file to your desired folder.  
+2. **Configure Proxies**: Add your **private** proxies to `proxy/proxy_list.txt`. For trusted proxies:  
+   - Purchase [[here](https://blueloperlabs.ch/proxy/wf)](https://blueloperlabs.ch/proxy/wf)  
+   - Follow the [[Webshare.io Proxies Guide](https://github.com/KevinBytesTheDust/CVAmp/wiki/Webshare.io-Proxies-Guide)](https://github.com/KevinBytesTheDust/CVAmp/wiki/Webshare.io-Proxies-Guide)  
+3. **Launch** the executable and wait for the GUI to load.  
+4. **Spawn Instances**: Be patient—if instances crash or buffer excessively, your hardware, network, or proxies may be struggling.
 
-### Requirements
+---
 
-- Proxies: private with high concurrency. Public proxies will not work for this heavy use.
-- OS: Windows only!  
-- Chrome: Google Chrome must be installed.
-- RAM: Primarily RAM intensive, 8 GB+ required. (~200 MB per viewer)
+### 📖 [Detailed Tutorial](https://github.com/KevinBytesTheDust/CVAmp/wiki/Detailed-Tutorial)
 
-With a 12700k and 32 GB RAM, I was able to reach 120 instances.  
+For a step-by-step walkthrough, visit our [Detailed Tutorial](https://github.com/KevinBytesTheDust/CVAmp/wiki/Detailed-Tutorial).
 
-Webshare disclaimer: I get commissions for purchases made through links.
+---
+
+### 💻 Requirements
+
+- **Operating System**: Windows only  
+- **Browser**: Google Chrome installed  
+- **Memory**: Minimum 8 GB RAM (approx. 200 MB per viewer)  
+- **Proxies**: Private, high-concurrency required (public proxies unsupported)
+
+> **Tip:** On an Intel Core i7-12700K with 32 GB RAM, the amplifier can handle up to 120 instances.
+
+*Webshare Disclosure*: I may earn a commission on purchases made through the proxy links.
+
+---
+
+### 🔮 Upcoming Features (Supporter Previews)
+
+Supporters enjoy an exclusive **first look** at advanced capabilities—help us test, refine, and shape these features before they launch publicly.
+
+- 🚀 **Twitch Login** _(preview for supporters)_  
+- 💬 **Auto Chat** _(preview for supporters)_  
+- ✨ **Early Feature Previews** _(supporter-only preview)_  
+- 🛠️ **Influence the Roadmap** _(preview and feedback)_
+
+These features are in active development and available to supporters as preview releases. Join the [[:gem: Supporter & Feature Tester](https://blueloperlabs.ch/supporter/wf)](https://blueloperlabs.ch/supporter/wf) program to get your hands on them early and contribute your feedback!
+
+Check out the code and contribute on GitHub: [[Crude Viewer Amplifier (CVAmp)](https://github.com/KevinBytesTheDust/CVAmp/)](https://github.com/KevinBytesTheDust/CVAmp/)  
+Become a [[:gem: Supporter & Feature Tester](https://blueloperlabs.ch/supporter/wf)](https://blueloperlabs.ch/supporter/wf) today and be the first to test upcoming innovations!
