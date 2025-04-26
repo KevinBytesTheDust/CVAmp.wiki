@@ -1,0 +1,65 @@
+# 🚀 Feature Preview (Supporter-Only)
+
+> **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
+
+![image](https://github.com/user-attachments/assets/a1c6a407-0555-4cff-bed2-a8af01091c0a)
+
+Welcome to the Feature Preview documentation for **Crude Viewer Amplifier** (CVAmp). Here you’ll find early insights into upcoming functionality. Use this guide to explore, test, and provide feedback on each feature.
+
+---
+
+## 1. Logged-In Instances via Tokens
+
+*CVAmp uses Twitch auth tokens to authenticate viewer instances without passwords.*
+
+**How to Obtain & Use Twitch Tokens:**
+1. **Open** an incognito/private browser window.
+2. **Sign Up** or **Log In** to a new Twitch account.
+3. **Grab Your Token**: Follow the steps at [Twitch-DL auth-token tutorial](https://twitch-dl.bezdomni.net/commands/download.html#downloading-subscriber-only-vods).
+4. **Do Not Logout**: Closing the window preserves token validity; logging out invalidates it.
+5. **Save Tokens**: Paste each token on its own line in `config/twitch_token_list.txt`.
+
+Usage in CVAmp:
+- CVAmp pairs each proxy and token by line: entry N in proxy_list.txt matches line N in twitch_token_list.txt.
+- If successfully authenticated, the instance status box will show a blue color ![image](https://github.com/user-attachments/assets/89e31b30-4da1-471a-ab36-a80e404c6de6)
+
+---
+
+## 2. Instance Context Menu
+
+*Quick Twitch-specific actions available via right-click on an instance box.*
+
+![image](https://github.com/user-attachments/assets/d6b28462-29e8-484a-bbf8-0bb471240c1f)
+
+| Action             | Description                                                                       |
+|--------------------|-----------------------------------------------------------------------------------|
+| **Infos**          | View instance ID, username, login status, follow status, token & proxy, and flags |
+| **Refresh**        | Reload the instance.                                                              |
+| **Restart**        | Completely restart this instance.                                         |
+| **Kill**           | Force-close the instance.                                                         |
+| **Screenshot**     | Capture and save the current view to disk, popup will op                          |
+| **Follow**         | Have this instance follow the current Twitch channel immediately.                 |
+| **Ads-Seen Flag**  | True if this instance has ever encountered an ad in this lifetime            |
+| **Bot-Detect Flag**| True if Twitch encountered any errors. This does not have to mean bad things!                                              |
+
+*Note: Right-click the blue instance box to access these options.*
+
+## 3. Twitch Chat, Auto-Chat & Follow
+
+- **Manual Chat:**
+  1. Select a username from the dropdown (or pick **Random**).  
+  2. Click into the message box, type your text and press enter to send.
+- **Auto-Chat:**
+  1. Toggle **Autoc​hat** on.  
+  2. Define your interval range (e.g., 10–15 seconds) to randomize delays.  
+  3. CVAmp will send messages sequentially from `chat_messages.txt`; once at end, it loops.
+  4. Use _Send one message_ to trigger one random selected message from on random selected logged-in user.
+- **Follow:**
+  1. Right-click on any blue instance box.  
+  2. Choose **Follow** to have that instance follow the current channel immediately.
+
+---
+
+
+
+
