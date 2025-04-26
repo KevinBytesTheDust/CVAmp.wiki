@@ -1,64 +1,54 @@
-## Receive 10 Free Proxies to Test the Tool
+## 🚀 Claim Your Free 10 Proxies
 
-1. Create an account on [https://www.webshare.io](https://blueloperlabs.ch/proxy/wf) and receive 10 free proxies to try if the tool works for you and your system.  
-Additionally, get 10% off your first proxy purchase at [https://www.webshare.io](https://blueloperlabs.ch/proxy/wf), if you are happy with your 10 free proxies.
-2. [Download proxy list](#download-your-proxy_listtxt) and test your free proxies.
+1. Sign up at [Webshare.io](https://blueloperlabs.ch/proxy/wf) to receive **10 free proxies** plus **10% off** your first paid plan.  
+2. Add the proxy entries directly into `proxy/proxy_list.txt` (see acquisition steps below).
 
-_Note: These trial proxies will only work for a small amount of time due to traffic restrictions._
+---
 
-## Recommended and Tested Proxies to Use With This Tool
+## ⭐ Recommended Webshare.io Proxy Plans
 
-Once you have successfully tested the tool and the proxies, consider upgrading your plan.  
-Navigate to the Proxy Plans and order one of the three recommended proxy plans listed below.
+Upgrade to a paid plan only after you’ve tested CVAmp with your free proxies. Choose the plan that fits your scale and budget:
 
-![image](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/6307417b-5237-4235-a0ea-7612662af4ef)
+| Plan              | Price (USD/mo) | Proxy Type                  | Count        | Concurrency                   | Best For                          |
+|-------------------|---------------:|-----------------------------|-------------:|-------------------------------|-----------------------------------|
+| 💼 **Starter**    | ~$9            | Datacenter (Shared)         | 100          | High Concurrency + Priority   | Entry-level testing, ≤50 viewers  |
+| 📈 **Growth**     | ~$22           | Static Residential (Shared) | 50 (custom)  | High Concurrency              | Medium-scale, reliable counts     |
+| 🚀 **Pro**        | ~$50           | Static Residential (Private)| 50 (custom)  | High Concurrency              | High-volume, maximum reliability  |
 
-### Choose One of the Following Webshare.io Proxy Plans (Updated 2024.11.09)
+Each plan includes:  
+- 1 000 GB bandwidth  
+- Regional allocation to your closest location  
+- 24/7 network support  
 
-#### - Minimum Plan (~$9/month)
-Possible concerns: Not all viewers will count, nsuccessful follow/raids, cloudflare blocks.
-1. Proxy Type: **Datacenter - Shared**
-2. Number of Proxies: 100 proxies, to balance uncounted viewers.
-3. Location: Allocate all proxies in the region closest to you.
-4. Bandwidth Limit: 1000 GB should suffice.
-5. Enable both High Concurrency and High-Priority Network.
+[Compare Plans & Order Now »](https://blueloperlabs.ch/proxy/wf)
 
-Check it out here: [Webshare.io datacenter proxies + 10% discount on your first purchase](https://blueloperlabs.ch/proxy/wf)
+> _Don’t forget to cancel anytime if you decide to pause or stop._
 
-#### - Medium Plan (~$22/month)
-Possible concerns: All viewer will count, but possibility for unsuccessful follow/raids.
-1. Proxy Type: **Static Residential - Shared**
-2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
-3. Location: Allocate all proxies in the region closest to you.
-4. Bandwidth Limit: 1000 GB should suffice.
-5. Enable High Concurrency, if you go higher than 50 viewers.
+---
 
-Check it out here: [Webshare.io residential proxies + 10% discount on your first purchase](https://blueloperlabs.ch/proxy/wf)
+## 📥 Acquire Your `proxy_list.txt`
 
-#### - Optimum Plan (~$50/month)
-Possible concerns: None, everything should work!
-1. Proxy Type: **Static Residential - Private**
-2. Number of Proxies: 50 proxies, or set a custom number to lower the price.
-3. Location: Allocate all proxies in the region closest to you.
-4. Bandwidth Limit: 1000 GB should suffice.
-5. Enable High Concurrency, if you go higher than 50 viewers.
+Choose one of the methods below to get your proxy list into CVAmp:
 
-Check it out here: [Webshare.io residential proxies + 10% discount on your first purchase](https://blueloperlabs.ch/proxy/wf)
-
-_Note: Please do not forget to cancel your subscription if you no longer use it._
-
-### Download Your Proxy_list.txt
-
-1. Navigate to the Proxy List page and click the Download button above the proxy table:  
-![image](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/ea306145-c31b-4409-b052-0736ae294311)
-
-2. Proceed by downloading/exporting the list:  
-![image](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/c3bc8adc-d2d5-46a4-9e83-109195ce4ddf)
-
-3. Add the proxies from your downloaded file to the `proxy/proxy_list.txt` file. Do not change the filename of `proxy_list.txt`.
-
-4. Check if the proxy counter shows the correct number of proxies:  
-![grafik](https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/6aafe670-4a09-4045-a421-a2b1c67e6e4f)
+**1. Download & Import**  
+1. Go to your Webshare.io Proxy List dashboard.  
+2. Click the **Download** button above your proxy table.  
+3. Save the CSV and rename it to `proxy_list.txt`.  
+4. Move the file into `proxy/proxy_list.txt` in your CVAmp folder.  
 
 
-_Webshare disclaimer: I get commissions for purchases made through links._
+  <img src="https://github.com/jlplenio/crude-twitch-viewer-bot/assets/16845311/ea306145-c31b-4409-b052-0736ae294311" alt="Download proxy list" width="600"/>
+
+
+> **Tip:** Open `proxy_list.txt` after import to verify the total proxy count.
+
+**2. Copy-Paste**  
+1. Open your downloaded `proxy_list.txt` in a text editor.  
+2. Select and copy all proxy lines.  
+3. Paste them directly into `proxy/proxy_list.txt` in your CVAmp folder (no filename changes).  
+
+
+
+> **Tip:** Ensure no extra whitespace—only raw proxy entries.
+
+*Webshare Disclosure: We may earn commissions on qualifying purchases made via above links.*
