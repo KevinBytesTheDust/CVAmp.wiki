@@ -1,8 +1,6 @@
-# 🚀 Feature Preview (Supporter-Only)
+![image](https://github.com/user-attachments/assets/a1c6a407-0555-4cff-bed2-a8af01091c0a)
 
 > **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
-
-![image](https://github.com/user-attachments/assets/a1c6a407-0555-4cff-bed2-a8af01091c0a)
 
 Welcome to the Feature Preview documentation for **Crude Viewer Amplifier** (CVAmp). Here you’ll find early insights into upcoming functionality. Use this guide to explore, test, and provide feedback on each feature.
 
