@@ -1,5 +1,3 @@
-# Run on a Cloud Server
-
 Offload all of CVAmp’s browser instances to a remote VPS so **your own PC stays free** for streaming, gaming or any other work. By running on a Windows Server 2022 machine in the cloud with RDP enabled, you avoid tying up CPU, RAM and network bandwidth locally—and your stream remains perfectly smooth.
 
 ![image](https://github.com/user-attachments/assets/d1100aa3-e180-43d2-b2de-ada4f4256092)
