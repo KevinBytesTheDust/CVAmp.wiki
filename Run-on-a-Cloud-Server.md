@@ -4,7 +4,7 @@ Offload all of CVAmp’s browser instances to a remote VPS so **your own PC stay
 
 ---
 
-## ⭐ Recommended [Space Hosting Plans](https://clientarea.space-hosting.net/aff.php?aff=476)  
+## ⭐ Recommended [Space Hosting Plans](http://clientarea.space-hosting.net/aff.php?aff=476&gid=25)  
 
 Each CVAmp browser instance uses **~300 MB** of RAM. Estimate your concurrent viewers by dividing total RAM by 0.3 GB.
 
@@ -19,17 +19,16 @@ Each CVAmp browser instance uses **~300 MB** of RAM. Estimate your concurrent vi
 ## How to Buy Your VPS  
 _Fill in the blanks below with your chosen settings and links._
 
-1. **Link:** Navigate to [our recommended Space Hosting provider](https://clientarea.space-hosting.net/aff.php?aff=476).
-2. **Category:** Scroll down and select the _VPS & RDP Hosting_ section.
-3. **Select Plan:** Select your plan based on your instance needs, see above. 
-4. **Operating System:** Select _Windows Server 2022_ in the dropdown menu.
-5. **Finish:** Complete the order.
+1. **Link:** Navigate to [our recommended Space Hosting provider](http://clientarea.space-hosting.net/aff.php?aff=476&gid=25).
+2. **Select Plan:** Select your plan based on your instance needs, see above. 
+3. **Operating System:** Select _Windows Server 2022_ in the dropdown menu.
+4. **Finish:** Complete the order.
 
 ---
 
 ## Connect via Remote Desktop
 
-0. Use the IP and credentials from your order mail from [Space Hosting](https://clientarea.space-hosting.net/aff.php?aff=476).
+0. Use the IP and credentials from your order mail from [Space Hosting](http://clientarea.space-hosting.net/aff.php?aff=476&gid=25).
 1. On your Windows PC press **Win + R**, type `mstsc` → **Enter**  
 2. In **Computer**, enter your VPS’s **public IP**  
 3. Click **Connect**, then log in as **Administrator** with your credentials  
@@ -51,4 +50,4 @@ _Fill in the blanks below with your chosen settings and links._
 ## Tips & Scaling
 
 - **Monitor** Task Manager’s memory tab in your RDP session.  
-- **Upgrade** to the next tier of [Space Hosting](https://clientarea.space-hosting.net/aff.php?aff=476) for more instances.  
+- **Upgrade** to the next tier of [Space Hosting](http://clientarea.space-hosting.net/aff.php?aff=476&gid=25) for more instances.  
