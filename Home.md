@@ -15,6 +15,8 @@ Supporters receive an **exclusive preview** of advanced features — Twitch logi
 3. **Launch** the executable and wait for the GUI to load.  
 4. **Spawn Instances**: Be patient—if instances crash or buffer excessively, your hardware, network, or proxies may be struggling.
 
+> Tip: Run CVAmp on a [Cloud Server with this guide](https://github.com/KevinBytesTheDust/CVAmp/wiki/Run-on-a-Cloud-Server), to stream lag-free.
+
 ---
 
 ### 📖 Detailed Tutorial
