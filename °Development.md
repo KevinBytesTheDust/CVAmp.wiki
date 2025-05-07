@@ -1,3 +1,4 @@
+- mature banner checks before low-cpu css blocks
 - offer test version with old headless binary to see up to 50 reduced ressorce usage
 - "chat is only for verified accounts" check
 - chzzik viewers do not increase
