@@ -8,18 +8,21 @@ Welcome to the Feature Preview documentation for **Crude Viewer Amplifier** (CVA
 
 ## 1. Logged-In Instances via Tokens
 
-*CVAmp uses Twitch auth tokens to authenticate viewer instances without passwords.*
+*CVAmp uses Twitch and Kick auth tokens to authenticate viewer instances without passwords.*
 
-**How to Obtain & Use Twitch Tokens:**
+**How to Obtain & Use Tokens:**
 1. **Open** an incognito/private browser window.
-2. **Sign Up** or **Log In** to a new Twitch account.
+2. **Sign Up** or **Log In** to a new Twitch/Kick account.
 3. **Grab Your Token**: Follow the steps at [Twitch-DL auth-token tutorial](https://twitch-dl.bezdomni.net/authentication.html).
-4. **Do Not Logout**: Closing the window preserves token validity; logging out invalidates it.
-5. **Save Tokens**: Paste each token on its own line in `config/twitch_token_list.txt`.
+4. **Token Type**: For Twitch we needs auth_token. For Kick we need session_token.
+5. **Do Not Logout**: Closing the window preserves token validity; logging out invalidates it.
+6. **Save Tokens**: Paste each token on its own line in `config/twitch-OR-kick_token_list.txt`.
 
 Usage in CVAmp:
 - CVAmp pairs each proxy and token by line: entry N in proxy_list.txt matches line N in twitch_token_list.txt.
 - If successfully authenticated, the instance status box will show a blue color ![image](https://github.com/user-attachments/assets/89e31b30-4da1-471a-ab36-a80e404c6de6)
+
+> **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
 
 ---
 
@@ -58,6 +61,8 @@ Usage in CVAmp:
   1. Right-click on any blue instance box.  
   2. Choose **Follow** to have that instance follow the current channel immediately.
 
+> **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
+
 ---
 
 ## 4. Kick.com Support
@@ -79,6 +84,8 @@ Configure high-quality private proxies (e.g. from [Webshare.io](https://bluelope
 3. Save and restart CVAmp—hidden elements will no longer render.
 
 > **Tip:** Use your browser's dev tools to identify and test selectors quickly.
+
+> **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
 
 ---
 
