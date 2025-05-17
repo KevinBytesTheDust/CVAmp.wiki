@@ -1,4 +1,4 @@
-- toggle building proxy pairs option
+- toggle building proxy pairs option, or allow for tokens without proxies, i.e. empty proxy list
 - mature banner checks before low-cpu css blocks
 - offer test version with old headless binary to see up to 50 reduced ressorce usage
 - "chat is only for verified accounts" check
