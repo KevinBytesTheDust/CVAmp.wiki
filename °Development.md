@@ -1,3 +1,4 @@
+- block hype trains, recheck 160p twitch selection
 - camoufox is a no, 1.2 gb ram and not gc quickly eats all
 - toggle building proxy pairs option, or allow for tokens without proxies, i.e. empty proxy list
 - mature banner checks before low-cpu css blocks
