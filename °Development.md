@@ -1,3 +1,4 @@
+- mouse movement, button press
 - twitch settings toggle, 3dots, to not show events, set via cookie/localstorage
 - Half RAM usage with stashed changes
 - socks5 supported?
