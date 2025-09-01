@@ -1,4 +1,4 @@
-- mouse movement, button press, verified accounts 
+- expose restart time in config, wished by supporter
 - twitch settings toggle, 3dots, to not show events, set via cookie/localstorage
 - Half RAM usage with stashed changes
 - socks5 supported?
