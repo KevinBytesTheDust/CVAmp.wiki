@@ -1,7 +1,5 @@
 ![image](https://github.com/user-attachments/assets/a1c6a407-0555-4cff-bed2-a8af01091c0a)
 
-> **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
-
 Welcome to the Feature Preview documentation for **Crude Viewer Amplifier** (CVAmp). Here you’ll find early insights into upcoming functionality. Use this guide to explore, test, and provide feedback on each feature.
 
 ---
@@ -21,8 +19,6 @@ Welcome to the Feature Preview documentation for **Crude Viewer Amplifier** (CVA
 Usage in CVAmp:
 - CVAmp pairs each proxy and token by line: entry N in proxy_list.txt matches line N in twitch_token_list.txt.
 - If successfully authenticated, the instance status box will show a blue color ![image](https://github.com/user-attachments/assets/89e31b30-4da1-471a-ab36-a80e404c6de6)
-
-> **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
 
 ---
 
@@ -61,8 +57,6 @@ Usage in CVAmp:
   1. Right-click on any blue instance box.  
   2. Choose **Follow** to have that instance follow the current channel immediately.
 
-> **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
-
 ---
 
 ## 4. Kick.com Support
@@ -84,8 +78,6 @@ Configure high-quality private proxies (e.g. from [Webshare.io](https://bluelope
 3. Save and restart CVAmp—hidden elements will no longer render.
 
 > **Tip:** Use your browser's dev tools to identify and test selectors quickly.
-
-> **Access:** Exclusive to [:gem: Supporters & Feature Testers](https://blueloperlabs.ch/supporter/wf)
 
 ---
 
