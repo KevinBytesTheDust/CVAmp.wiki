@@ -1,6 +1,3 @@
-> Tip: Run CVAmp on a [Cloud Server with this guide](https://github.com/KevinBytesTheDust/CVAmp/wiki/Run-on-a-Cloud-Server), to stream lag-free.
-
-
 ## 🚀 Claim Your Free 10 Proxies
 
 1. Sign up at [Webshare.io](https://blueloperlabs.ch/proxy/wf) to receive **10 free proxies** plus **10% off** your first paid plan.  
