@@ -1,3 +1,4 @@
+- 0.8 had no cloudflare kick blocks, 1.0 does
 - expose restart time in config, wished by supporter
 - twitch settings toggle, 3dots, to not show events, set via cookie/localstorage
 - Half RAM usage with stashed changes
